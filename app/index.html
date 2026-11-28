@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthBudget — Household Budget Planner</title>
+<meta name="description" content="HearthBudget helps a household plan its money: income, spending, budgets, savings goals and monthly reports, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <span class="brand-name">HearthBudget</span>
+    <span class="brand-tag">Home money, in order</span>
+  </a>
+  <nav class="mainnav" aria-label="Main sections">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+  </nav>
+  <div class="topbar-right">
+    <label class="month-picker">Month
+      <select id="monthSelect" aria-label="Choose month"></select>
+    </label>
+    <button id="resetDemo" class="btn btn-ghost" type="button">Reset demo data</button>
+  </div>
+</header>
+
+<main id="app" class="page" aria-live="polite"></main>
+
+<footer class="footer">
+  <p><strong>HearthBudget</strong> — a household budget planner. Figures are saved in this browser only; nothing leaves your device.</p>
+  <p class="footer-links">
+    <a href="#/">Dashboard</a> · <a href="#/transactions">Transactions</a> · <a href="#/budgets">Budgets</a> ·
+    <a href="#/goals">Goals</a> · <a href="#/reports">Reports</a>
+  </p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
